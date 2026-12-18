@@ -18,16 +18,10 @@ go run main.go
 
 **Tugas 2:**
 
-Key API gratis dari [OpenWeatherMap](https://home.openweathermap.org/api_keys). Key dibaca lewat environment variable, tidak ditulis di source code.
+Key API[OpenWeatherMap](https://home.openweathermap.org/api_keys)
 
 ```bash
 cd 2-weather
 export OPENWEATHER_API_KEY=key_anda
 go run main.go
-```
-
-Di Windows PowerShell, ganti baris export dengan:
-
-```powershell
-$env:OPENWEATHER_API_KEY = "key_anda"
 ```
